@@ -38,10 +38,10 @@ public class Game
 
         switch (word)
         {
-            case "w": message = Actions.Move(this, 0, 1); break;
-            case "s": message = Actions.Move(this, 0, -1); break;
-            case "a": message = Actions.Move(this, -1, 0); break;
-            case "d": message = Actions.Move(this, 1, 0); break;
+            case "w": message = Actions.Move(this, 0, -1); break;   // вверх: y уменьшается
+            case "s": message = Actions.Move(this, 0, 1); break;    // вниз: y растёт
+            case "a": message = Actions.Move(this, -1, 0); break;   // влево: x уменьшается
+            case "d": message = Actions.Move(this, 1, 0); break;    // вправо: x растёт
             case "use": message = Actions.UseItem(this, number); break;
             case "buy": message = Actions.Buy(this, number); break;
 
